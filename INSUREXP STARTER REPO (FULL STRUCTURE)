@@ -1,0 +1,31 @@
+insurexp/
+├── backend/
+│   ├── prisma/
+│   │   └── schema.prisma
+│   ├── src/
+│   │   ├── controllers/
+│   │   │   ├── billing.controller.js
+│   │   │   ├── service.controller.js
+│   │   │   └── verification.controller.js
+│   │   ├── routes/
+│   │   │   ├── billing.routes.js
+│   │   │   ├── service.routes.js
+│   │   │   └── verification.routes.js
+│   │   ├── utils/
+│   │   │   └── billing.js
+│   │   └── app.js
+│   ├── package.json
+│   └── .env.example
+│
+├── frontend/
+│   ├── index.html
+│   ├── src/
+│   │   ├── main.jsx
+│   │   ├── App.jsx
+│   │   ├── api.js
+│   │   └── components/
+│   │       ├── BillingForm.jsx
+│   │       └── BillTable.jsx
+│   └── package.json
+│
+└── README.md
